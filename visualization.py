@@ -4,9 +4,9 @@ import pandas as pd
 import matplotlib.pyplot as plt
 import seaborn as sns
 
-ROOT = Path(__file__).resolve().parents[1]
-DATA = ROOT / "data"
-CHARTS = ROOT / "charts"
+ROOT = Path(__file__).resolve().parent
+DATA = ROOT
+CHARTS = ROOT
 CHARTS.mkdir(exist_ok=True)
 
 def load_data():
