@@ -19,3 +19,9 @@ This repository contains the final executive report for the E-Governance and Dig
 
 ## Important data-quality note
 The UIDAI dashboard values in the report are provisional working-dataset values. Verify the official dashboard's retrieval date, reporting period, units and definitions before final submission or policy use. Telecom subscriptions per 100 inhabitants are not the percentage of unique people using the internet.
+
+## Submitted By
+- **Name:** Suraj Hembrom
+- **Institution:** Beharagora Polytechnic (Jharkhand University of Technology)
+- **Internship Organization:** YuvaIntern
+- **Submission Date:** December 30, 2026
