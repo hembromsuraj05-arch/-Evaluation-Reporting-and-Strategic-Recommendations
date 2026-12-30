@@ -3,10 +3,6 @@
 ## Internship project
 This repository contains the final executive report for the E-Governance and Digital Services data-analysis internship.
 
-## Report
-- `report/Week_4_Evaluation_Reporting_and_Strategic_Recommendations.docx`
-- `report/Week_4_Evaluation_Reporting_and_Strategic_Recommendations.pdf`
-
 ## Main sections
 1. Introduction
 2. Methodology
